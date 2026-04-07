@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio de Arquitectura | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Estudio ARQ</div>
+        <ul class="nav-links">
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#estudio">Estudio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Arquitectura Contemporánea</span>
+            <h1 class="hero-title">
+                Diseñando
+                <span>Espacios</span>
+                que Inspiran
+            </h1>
+            <p class="hero-description">
+                Somos un estudio de arquitectura dedicado a crear experiencias espaciales únicas. 
+                Cada proyecto es una oportunidad para fusionar funcionalidad, estética y sostenibilidad.
+            </p>
+            <a href="#proyectos" class="hero-cta">
+                Ver Proyectos
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="proyectos">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">Proyectos Seleccionados</h2>
+            </div>
+            <a href="#" class="hero-cta" style="padding: 0.8rem 1.5rem; font-size: 0.75rem;">
+                Ver Todos
+            </a>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Casa Minimalista" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residencial</span>
+                    <h3 class="project-title">Casa Horizonte</h3>
+                    <span class="project-year">2024</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Torre Oficinas" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Corporativo</span>
+                    <h3 class="project-title">Torre Nexus</h3>
+                    <span class="project-year">2023</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80" alt="Museo Arte" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Cultural</span>
+                    <h3 class="project-title">Museo de Arte Moderno</h3>
+                    <span class="project-year">2023</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800&q=80" alt="Centro Cultural" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Público</span>
+                    <h3 class="project-title">Centro Cultural del Lago</h3>
+                    <span class="project-year">2022</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Villa Lujo" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Residencial</span>
+                    <h3 class="project-title">Villa Serenidad</h3>
+                    <span class="project-year">2024</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Oficinas Creative" class="project-image">
+                <div class="project-overlay">
+                    <span class="project-category">Comercial</span>
+                    <h3 class="project-title">Espacio Creative Hub</h3>
+                    <span class="project-year">2023</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="estudio">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Arquitecto">
+        </div>
+        <div class="about-content">
+            <span class="section-subtitle">Sobre Nosotros</span>
+            <h2>Creemos en la arquitectura como experiencia vital</h2>
+            <p>
+                Fundado en 2015, nuestro estudio se ha dedicado a explorar los límites entre 
+                el espacio interior y exterior, la luz y la sombra, lo público y lo privado.
+            </p>
+            <p>
+                Cada proyecto es una colaboración íntima con nuestros clientes, donde escuchamos 
+                sus necesidades y aspiraciones para traducirlas en espacios que trascienden 
+                lo ordinario.
+            </p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <h3>150+</h3>
+                    <p>Proyectos</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12</h3>
+                    <p>Premios</p>
+                </div>
+                <div class="stat-item">
+                    <h3>9</h3>
+                    <p>Años</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="section-header">
+            <div>
+                <span class="section-subtitle">Especialidades</span>
+                <h2 class="section-title">Servicios</h2>
+            </div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-item">
+                <span class="service-number">01</span>
+                <h3>Diseño Arquitectónico</h3>
+                <p>Conceptualización y desarrollo de proyectos residenciales, comerciales e institucionales con enfoque innovador.</p>
+            </div>
+
+            <div class="service-item">
+                <span class="service-number">02</span>
+                <h3>Interiorismo</h3>
+                <p>Diseño de interiores que complementan la arquitectura, creando ambientes coherentes y funcionales.</p>
+            </div>
+
+            <div class="service-item">
+                <span class="service-number">03</span>
+                <h3>Urbanismo</h3>
+                <p>Planificación y desarrollo de espacios urbanos que promueven la convivencia y sostenibilidad.</p>
+            </div>
+
+            <div class="service-item">
+                <span class="service-number">04</span>
+                <h3>Restauración</h3>
+                <p>Rehabilitación de patrimonio arquitectónico respetando su esencia histórica mientras incorpora comodidades modernas.</p>
+            </div>
+
+            <div class="service-item">
+                <span class="service-number">05</span>
+                <h3>Consultoría</h3>
+                <p>Asesoramiento especializado en sostenibilidad, eficiencia energética y normativas de construcción.</p>
+            </div>
+
+            <div class="service-item">
+                <span class="service-number">06</span>
+                <h3>Visualización 3D</h3>
+                <p>Renderizado fotorealista y recorridos virtuales para presentar proyectos con máximo impacto visual.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="contact-info">
+            <span class="section-subtitle">Contacto</span>
+            <h2>Comencemos un proyecto juntos</h2>
+            <p>
+                Estamos listos para escuchar tu visión y transformarla en realidad. 
+                Contáctanos para una consulta inicial sin compromiso.
+            </p>
+
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:hola@estudioarq.com" class="contact-value">hola@estudioarq.com</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Teléfono</span>
+                    <a href="tel:+34123456789" class="contact-value">+34 123 456 789</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Dirección</span>
+                    <span class="contact-value">Calle Arquitectura 42, Madrid</span>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <div class="form-group">
+                <input type="text" id="nombre" placeholder=" " required>
+                <label for="nombre">Nombre</label>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder=" " required>
+                <label for="email">Email</label>
+            </div>
+            <div class="form-group">
+                <input type="text" id="asunto" placeholder=" ">
+                <label for="asunto">Asunto</label>
+            </div>
+            <div class="form-group">
+                <textarea id="mensaje" placeholder=" " required></textarea>
+                <label for="mensaje">Mensaje</label>
+            </div>
+            <button type="submit" class="submit-btn">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Estudio ARQ</div>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Behance</a>
+        </div>
+        <div class="footer-copy">© 2024 Estudio de Arquitectura. Todos los derechos reservados.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
